@@ -1,0 +1,37 @@
+body {
+  background-image: url(images/landingbooks.jpg);
+  background-position: center;
+  background-size: 2100px 1600px;
+}
+
+.container2 {
+  margin-left: 200px;
+  margin-right: 200px;
+  background-color: rgba(207, 194, 178, 0.4);
+  border-radius: 3px;
+}
+
+h1 {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 200px;
+  margin-bottom: 90px;
+  margin-left: auto;
+  margin-right: auto;
+  color: white;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  text-shadow: 4px black;
+}
+
+.container1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  margin: auto;
+}
